@@ -198,7 +198,8 @@
 
   /* Gallery */
   .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
-  .gallery figure { margin: 0; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+  .gallery .num { position: absolute; top: 8px; left: 8px; min-width: 38px; height: 38px; padding: 0 8px; border-radius: 10px; display: grid; place-items: center; background: var(--gold); color: #171200; font-family: Oswald, sans-serif; font-size: 20px; }
+  .gallery figure { position: relative; margin: 0; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
   .gallery img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; }
   .gallery figure:hover img { transform: scale(1.05); }
   .head p a { color: var(--gold); font-weight: 600; }
@@ -413,14 +414,18 @@
         <p>Straight from our Instagram. Follow <a href="https://www.instagram.com/swinton_one/" target="_blank" rel="noopener">@swinton_one</a> for more.</p>
       </div>
       <div class="gallery">
-        <figure><img src="photos/cut-1.jpg" alt="Low fade with slicked back top" loading="lazy" width="408" height="948"></figure>
-        <figure><img src="photos/cut-2.jpg" alt="Barber cutting hair under the blue hexagon lights" loading="lazy" width="408" height="948"></figure>
-        <figure><img src="photos/cut-3.jpg" alt="Taper fade against the green wall" loading="lazy" width="408" height="948"></figure>
-        <figure><img src="photos/cut-4.jpg" alt="Skin fade and beard trim" loading="lazy" width="408" height="948"></figure>
-        <figure><img src="photos/cut-5.jpg" alt="Taper fade from the side" loading="lazy" width="408" height="948"></figure>
-        <figure><img src="photos/cut-6.jpg" alt="Fresh cut in the chair" loading="lazy" width="408" height="948"></figure>
-        <figure><img src="photos/cut-7.jpg" alt="Curly top with a fade by the window" loading="lazy" width="408" height="948"></figure>
-        <figure><img src="photos/cut-8.jpg" alt="Barbers at work in the shop" loading="lazy" width="408" height="948"></figure>
+        <figure><img src="photos/cut-1.jpg" alt="Low fade with slicked back top" loading="lazy" width="408" height="948"><b class="num">1</b></figure>
+        <figure><img src="photos/cut-2.jpg" alt="Barber cutting hair under the blue hexagon lights" loading="lazy" width="408" height="948"><b class="num">2</b></figure>
+        <figure><img src="photos/cut-3.jpg" alt="Taper fade against the green wall" loading="lazy" width="408" height="948"><b class="num">3</b></figure>
+        <figure><img src="photos/cut-4.jpg" alt="Skin fade and beard trim" loading="lazy" width="408" height="948"><b class="num">4</b></figure>
+        <figure><img src="photos/cut-5.jpg" alt="Taper fade from the side" loading="lazy" width="408" height="948"><b class="num">5</b></figure>
+        <figure><img src="photos/cut-6.jpg" alt="Fresh cut in the chair" loading="lazy" width="408" height="948"><b class="num">6</b></figure>
+        <figure><img src="photos/cut-7.jpg" alt="Curly top with a fade by the window" loading="lazy" width="408" height="948"><b class="num">7</b></figure>
+        <figure><img src="photos/cut-8.jpg" alt="Barbers at work in the shop" loading="lazy" width="408" height="948"><b class="num">8</b></figure>
+        <figure><img src="photos/cut-9.jpg" alt="Customers in the chair" loading="lazy" width="408" height="948"><b class="num">9</b></figure>
+        <figure><img src="photos/cut-10.jpg" alt="Child's fade from behind" loading="lazy" width="408" height="948"><b class="num">10</b></figure>
+        <figure><img src="photos/cut-11.jpg" alt="Child's fade in the chair" loading="lazy" width="408" height="948"><b class="num">11</b></figure>
+        <figure><img src="photos/cut-12.jpg" alt="Long hair before the cut" loading="lazy" width="408" height="948"><b class="num">12</b></figure>
       </div>
     </div>
   </section>
