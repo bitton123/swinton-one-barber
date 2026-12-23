@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "BarberShop",
   "name": "Swinton One Barber",
-  "address": { "@type": "PostalAddress", "addressLocality": "Swinton", "addressRegion": "Manchester", "addressCountry": "GB" },
+  "address": { "@type": "PostalAddress", "streetAddress": "215 Chorley Road", "postalCode": "M27 6AZ", "addressLocality": "Swinton", "addressRegion": "Manchester", "addressCountry": "GB" },
   "priceRange": "£10–£33",
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" },
@@ -230,6 +230,8 @@
   .hours tr.today td:first-child::after { content: "Today"; margin-left: 8px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
   .find p { color: var(--muted); margin-bottom: 18px; }
   .find .place { font-family: Oswald, sans-serif; font-size: 28px; font-weight: 700; color: var(--text); line-height: 1.15; margin-bottom: 6px; }
+  .find .place { font-style: normal; margin-bottom: 16px; }
+  .map { display: block; width: 100%; height: 240px; border: 0; border-radius: 14px; margin-bottom: 16px; background: var(--panel-2); }
   .find .btn { width: 100%; }
 
   .socials { display: grid; gap: 10px; margin-top: 14px; }
@@ -328,13 +330,13 @@
         <circle cx="8" cy="20" r="6" fill="#ffe27a"/><circle cx="60" cy="7" r="6" fill="#ffe27a"/><circle cx="112" cy="20" r="6" fill="#ffe27a"/>
         <circle cx="60" cy="48" r="6" fill="#e0293f"/><circle cx="36" cy="54" r="4" fill="#e0293f"/><circle cx="84" cy="54" r="4" fill="#e0293f"/>
       </svg>
-      <span class="eyebrow">Swinton · Manchester</span>
+      <span class="eyebrow">215 Chorley Road · Swinton</span>
       <h1>Swinton One Barber</h1>
       <p class="lead">Sharp cuts, skin fades and hot towel shaves. <b>Open 7 days a week.</b></p>
       <div class="walkin">Walk-ins only <span>· No appointments</span></div>
       <div class="cta">
         <a class="btn primary" href="#prices">See prices</a>
-        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Swinton+One+Barber+Swinton+Manchester" target="_blank" rel="noopener">
+        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=215+Chorley+Road%2C+Swinton%2C+Manchester+M27+6AZ" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
           Get directions
         </a>
@@ -463,9 +465,9 @@
         </div>
         <div class="panel find" id="find">
           <h3>Find us</h3>
-          <div class="place">Swinton, Manchester</div>
-          <p>Look for the barber pole. Tap below to open the shop in Google Maps and get directions from wherever you are.</p>
-          <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Swinton+One+Barber+Swinton+Manchester" target="_blank" rel="noopener">
+          <address class="place">215 Chorley Road<br>Swinton, Manchester<br>M27 6AZ</address>
+          <iframe class="map" title="Map showing Swinton One Barber at 215 Chorley Road, Swinton" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=215+Chorley+Road,+Swinton,+Manchester+M27+6AZ&z=16&output=embed"></iframe>
+          <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=215+Chorley+Road%2C+Swinton%2C+Manchester+M27+6AZ" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
             Get directions
           </a>
@@ -496,14 +498,15 @@
 <footer>
   <div class="wrap">
     <span class="brand">Swinton <span>One</span> Barber</span>
-    Swinton, Manchester · Walk-ins only · Open 7 days a week
+    215 Chorley Road, Swinton, Manchester M27 6AZ
+    <div style="margin-top:6px">Walk-ins only · Open 7 days a week</div>
     <div style="margin-top:6px">Mon – Sat 9am – 6pm · Sun 10am – 4pm</div>
   </div>
 </footer>
 
 <div class="dock">
   <a class="btn ghost" href="#prices">Prices</a>
-  <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Swinton+One+Barber+Swinton+Manchester" target="_blank" rel="noopener">
+  <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=215+Chorley+Road%2C+Swinton%2C+Manchester+M27+6AZ" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
     Directions
   </a>
